@@ -26,7 +26,7 @@ On recent Linux kernels (`>= 6.9` / Ubuntu HWE), the kernel machine driver `snd_
 ## Quick Start
 
 ```bash
-git clone <YOUR_REPO_URL>
+git clone https://github.com/k0teyka/huawei-klwl-linux-audio-fix.git
 cd huawei-klwl-linux-audio-fix
 sudo ./install.sh
 ```
@@ -70,7 +70,7 @@ sudo ./uninstall.sh
 ### Быстрая установка
 
 ```bash
-git clone <YOUR_REPO_URL>
+git clone https://github.com/k0teyka/huawei-klwl-linux-audio-fix.git
 cd huawei-klwl-linux-audio-fix
 sudo ./install.sh
 ```
